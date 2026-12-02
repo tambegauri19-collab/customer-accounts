@@ -1,0 +1,10 @@
+
+Flask
+Flask-Cors
+Flask-Talisman
+SQLAlchemy
+nose
+coverage
+flake8
+pylint
+gunicorn
